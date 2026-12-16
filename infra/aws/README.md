@@ -2,7 +2,8 @@
 
 This is an **additive** Terraform scaffold for the existing research repo.
 It creates **real billable AWS resources** when you run `terraform apply`.
-**Neither configuration has been applied to an AWS account or integration-tested.**
+The `persistent` bucket and the `experiment-worker` have been used for real: both 15K configs
+(`baseline-15k` and `rerank-15k`) ran end to end in November 2026. Treat the rest as experimental.
 
 ## Cost and account safety
 
